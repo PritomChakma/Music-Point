@@ -21,7 +21,7 @@ const Nav = () => {
     </>
   );
   return (
-    <div className="navbar bg-gray-900 text-white shadow-sm sticky top-0 z-10">
+    <div className="navbar bg-gray-900 h-20 text-white shadow-sm sticky top-0 z-10">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
