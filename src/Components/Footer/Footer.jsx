@@ -1,58 +1,95 @@
 const Footer = () => {
   return (
-    <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10">
-      <nav>
-        <h6 className="footer-title">Services</h6>
-        <a className="link link-hover">Branding</a>
-        <a className="link link-hover">Design</a>
-        <a className="link link-hover">Marketing</a>
-        <a className="link link-hover">Advertisement</a>
-      </nav>
-      <nav>
-        <h6 className="footer-title">Company</h6>
-        <a className="link link-hover">About us</a>
-        <a className="link link-hover">Contact</a>
-        <a className="link link-hover">Jobs</a>
-        <a className="link link-hover">Press kit</a>
-      </nav>
-      <nav>
-        <h6 className="footer-title">Social</h6>
-        <div className="grid grid-flow-col gap-4">
-          <a>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="fill-current"
-            >
-              <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path>
-            </svg>
-          </a>
-          <a>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="fill-current"
-            >
-              <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path>
-            </svg>
-          </a>
-          <a>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="fill-current"
-            >
-              <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path>
-            </svg>
-          </a>
+    <footer className="bg-[#0d0d0d] text-gray-300 py-12 px-6">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+        {/* Brand / Logo */}
+        <div>
+          <h2 className="text-2xl font-bold text-white mb-3">TuneStore 🎵</h2>
+          <p className="text-gray-400 text-sm leading-relaxed">
+            Your trusted shop for premium musical instruments. Play the rhythm
+            of your passion with the best quality gear!
+          </p>
         </div>
-      </nav>
+
+        {/* Shop Links */}
+        <div className="flex flex-col">
+          <h6 className="footer-title text-orange-400">Shop</h6>
+          <a className="link link-hover text-gray-300">Guitars</a>
+          <a className="link link-hover text-gray-300">Keyboards</a>
+          <a className="link link-hover text-gray-300">Drums</a>
+          <a className="link link-hover text-gray-300">Violins</a>
+          <a className="link link-hover text-gray-300">Ukulele</a>
+        </div>
+
+        {/* Support */}
+        <div className="flex flex-col">
+          <h6 className="footer-title text-orange-400">Support</h6>
+          <a className="link link-hover text-gray-300">Help Center</a>
+          <a className="link link-hover text-gray-300">Warranty & Repair</a>
+          <a className="link link-hover text-gray-300">Order Tracking</a>
+          <a className="link link-hover text-gray-300">Shipping Policy</a>
+        </div>
+
+        {/* Social */}
+        <div>
+          <h6 className="footer-title text-orange-400">Follow Us</h6>
+          <div className="flex gap-4 mt-2 text-white">
+            {/* Facebook */}
+            <a className="hover:text-orange-400 transition">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path d="M9 8H6v4h3v12h5V12h3.6l.4-4h-4V6.3C14 5.3 14.2 5 15.2 5H18V1h-3.8C10.6 1 9 2.6 9 5.8V8z" />
+              </svg>
+            </a>
+
+            {/* Instagram */}
+            <a className="hover:text-orange-400 transition">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 
+                5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 
+                1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 
+                3a5 5 0 100 10 5 5 0 000-10zm0 2.2a2.8 2.8 0 110 5.6 
+                2.8 2.8 0 010-5.6zM17.3 6a1 1 0 110 2 1 1 0 010-2z"
+                />
+              </svg>
+            </a>
+
+            {/* YouTube */}
+            <a className="hover:text-orange-400 transition">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="28"
+                height="28"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M19.6 3.2c-3.6-.2-11.6-.2-15.2 0C.5 3.5 0 5.8 0 12s.5 8.5 
+                4.4 8.8c3.6.2 11.6.2 15.2 0 3.9-.3 4.4-2.6 4.4-8.8s-.5-8.5-4.4-8.8zM9 16V8l8 
+                4-8 4z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Line */}
+      <div className="text-center text-gray-500 text-sm mt-10 border-t border-gray-700 pt-5">
+        © {new Date().getFullYear()} TuneStore. All rights reserved.
+      </div>
     </footer>
   );
 };

@@ -48,7 +48,7 @@ const Nav = () => {
             {Links}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">MusicPoint</a>
+        <a className="btn btn-ghost text-xl">TuneStore</a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">{Links}</ul>
