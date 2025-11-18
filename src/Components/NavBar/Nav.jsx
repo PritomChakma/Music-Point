@@ -21,7 +21,7 @@ const Nav = () => {
     </>
   );
   return (
-    <div className="navbar bg-base-100 shadow-sm sticky top-0 z-10">
+    <div className="navbar bg-gray-900 text-white shadow-sm sticky top-0 z-10">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -43,7 +43,7 @@ const Nav = () => {
           </div>
           <ul
             tabIndex="-1"
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-gray-900 text-white rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             {Links}
           </ul>
@@ -68,13 +68,10 @@ const Nav = () => {
         </div>
         <ul
           tabIndex="-1"
-          className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+          className="menu menu-sm dropdown-content bg-gray-900 text-white rounded-box z-1 mt-12 w-52 p-2 shadow"
         >
           <li>
-            <a className="justify-between">
-              Profile
-              <span className="badge">New</span>
-            </a>
+            <a className="justify-between">Profile</a>
           </li>
           <li>
             <a>Settings</a>
