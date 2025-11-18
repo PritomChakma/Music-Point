@@ -4,6 +4,8 @@ import {
 } from "react-router-dom";
 import Home from "../Pages/Home/Home";
 import Layout from "./Layout";
+import AddProducts from "../Components/AddProduct/AddProducts";
+import UpdateProducts from "../Components/UpdateProducts/UpdateProducts";
 
 const router = createBrowserRouter([
   {
@@ -14,6 +16,14 @@ const router = createBrowserRouter([
         {
             path:"/",
             element:<Home></Home>
+        },
+        {
+          path:"/addProducts",
+          element:<AddProducts></AddProducts>
+        },
+        {
+          path:"/updateProducts",
+          element:<UpdateProducts></UpdateProducts>
         }
     ]
   },
