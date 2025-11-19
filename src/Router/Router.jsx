@@ -6,6 +6,7 @@ import Home from "../Pages/Home/Home";
 import Layout from "./Layout";
 import AddProducts from "../Components/AddProduct/AddProducts";
 import UpdateProducts from "../Components/UpdateProducts/UpdateProducts";
+import Guitar from "../Components/Instruments/Guitar";
 
 const router = createBrowserRouter([
   {
@@ -24,6 +25,10 @@ const router = createBrowserRouter([
         {
           path:"/updateProducts",
           element:<UpdateProducts></UpdateProducts>
+        },
+        {
+          path:"/guitar",
+          element:<Guitar></Guitar>
         }
     ]
   },
